@@ -113,28 +113,30 @@ not specified, the wrapper element name will match the structure name. This para
 SOAP services. This parameter is optional.
 
 ```
-{
-    "SIROUTER.uri.path.template": null,
-    "SIROUTER.http.request.method": "GET",
-    "SIROUTER.wrap.input.parameters": false,
-    "SIROUTER.wrap.output.parameter": false,
-    "SIROUTER.consumes": "application/json",
-    "SIROUTER.produces": "application/json",
-    "SIROUTER.response.code.parameter": "RESPONSECODE",
-    "SIROUTER.http.headers.parameter": "RESPONSEHEADERS",
-    "SIROUTER.PAYLOADIN.usage": "input",
-    "SIROUTER.PAYLOADOUT.usage": "output",
-    "SIROUTER.RESPONSECODE.usage": "output",
-    "SIROUTER.RESPONSEHEADERS.usage": "output",
-    "responses": {
-        "200": {
-            "description": "Successful operation XXXXXX"
-        },
-        "400": {
-            "description": "yyyyyyy"
+    "properties": [
+        {
+            "SIROUTER.uri.path.template": null,
+            "SIROUTER.http.request.method": "GET",
+            "SIROUTER.wrap.input.parameters": false,
+            "SIROUTER.wrap.output.parameter": false,
+            "SIROUTER.consumes": "application/json",
+            "SIROUTER.produces": "application/json",
+            "SIROUTER.response.code.parameter": "RESPONSECODE",
+            "SIROUTER.http.headers.parameter": "RESPONSEHEADERS",
+            "SIROUTER.PAYLOADIN.usage": "input",
+            "SIROUTER.PAYLOADOUT.usage": "output",
+            "SIROUTER.RESPONSECODE.usage": "output",
+            "SIROUTER.RESPONSEHEADERS.usage": "output",
+            "responses": {
+                "200": {
+                    "description": "Successful operation XXXXXX"
+                },
+                "400": {
+                    "description": "yyyyyyy"
+                }
+            }
         }
-    }
-}
+    ]
 ```
 **properties** - X
 
