@@ -21,22 +21,30 @@ curl https://api.github.com/repos/jsranko/si-iws-builder/releases/latest --insec
 ```
 2. Run with the configuration from ifs
 ```
-java -cp si-iws-builder-latest.jar de.sranko_informatik.ibmi.iwsbuilder.App "SIIIA.iws"
+java -cp si-iws-builder-latest.jar 
+     de.sranko_informatik.ibmi.iwsbuilder.App "SIIIA.iws"
 ```
 3. Run with the configuration from QSYS.LIB
 ```
-java -cp si-iws-builder-latest.jar de.sranko_informatik.ibmi.iwsbuilder.App "/QSYS.LIB/SIIIA.LIB/QIWSSSRC.FILE/SIIIA.MBR"
+java -cp si-iws-builder-latest.jar 
+     de.sranko_informatik.ibmi.iwsbuilder.App "/QSYS.LIB/SIIIA.LIB/QIWSSSRC.FILE/SIIIA.MBR"
 ```
 
 # How to debug IWS Builder
 
 1. Debug with the configuration from ifs
 ```
-java -Xdebug -Xrunjdwp:transport=dt_socket,address=8998,server=y -cp si-iws-builder-latest.jar de.sranko_informatik.ibmi.iwsbuilder.App "SIIIA.iws"
+java -Xdebug 
+     -Xrunjdwp:transport=dt_socket,address=8998,server=y 
+     -cp si-iws-builder-latest.jar 
+     de.sranko_informatik.ibmi.iwsbuilder.App "SIIIA.iws"
 ```
 2. Debug with the configuration from QSYS.LIB
 ```
-java -Xdebug -Xrunjdwp:transport=dt_socket,address=8998,server=y -cp si-iws-builder-latest.jar de.sranko_informatik.ibmi.iwsbuilder.App "/QSYS.LIB/SIIIA.LIB/QIWSSSRC.FILE/SIIIA.MBR"
+java -Xdebug 
+     -Xrunjdwp:transport=dt_socket,address=8998,server=y 
+     -cp si-iws-builder-latest.jar 
+     de.sranko_informatik.ibmi.iwsbuilder.App "/QSYS.LIB/SIIIA.LIB/QIWSSSRC.FILE/SIIIA.MBR"
 ```
 
 
