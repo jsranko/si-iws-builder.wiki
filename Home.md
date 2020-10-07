@@ -7,6 +7,7 @@ si-iws-builder is an opensource library to save IBM IWS (IBM Integrated Web Appl
 * ... and much more
 
 # How to create IWSS definition
+IWSS (Integrated Web application Server Source) describes services for one server.
 ```
 {
     "server": {
@@ -65,7 +66,8 @@ si-iws-builder is an opensource library to save IBM IWS (IBM Integrated Web Appl
     ]
 }
 ```
-
+* Server - Describe new integrated Web services server with the specified name. The name must be unique.
+* > Name - x
 # How to use IWS Builder
 The project was created as a Maven project and can be used with Maven. 
 
