@@ -5,7 +5,8 @@ si-iws-builder is an opensource library to save IBM IWS (IBM Integrated Web Appl
 * save creation time
 * save time for changes
 * ... and much more
-The library is based on IBM Qshell tools. For more details see here [Integrated Web Services for IBM i - Web services made easy](https://www.ibm.com/support/pages/integrated-web-services-ibm-i-web-services-made-easy)
+
+The library is based on IBMs collection of Qshell commands. For more details see here [Integrated Web Services for IBM i - Web services made easy](https://www.ibm.com/support/pages/integrated-web-services-ibm-i-web-services-made-easy)
 
 # How to create IWSS definition
 
@@ -84,7 +85,7 @@ the command fails.
     ]
 }
 ```
-**services** - Describe x
+**services** - B
    + **Name** - Sp
 
 # How to use IWS Builder
