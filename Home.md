@@ -85,8 +85,32 @@ the command fails.
     ]
 }
 ```
-**services** - B
-   + **Name** - Sp
+**services** - Describe Web Services to be created.
+   + **name** - Specifies the name of the web service. If not specified, the program object name will be used.
+   + **programObject** - Specifies the integrated file system path to the ILE program or service program that will be deployed
+as a web service.
+   + **userId** - Specifies the user profile the web service will run under. If not specified, the web service will run
+under the web services server user profile. A value of *SERVER will ensure the web service runs under
+the same user profile as the web services server. the same user profile as the web services server. A
+value of *AUTHENTICATED will ensure the web service runs under an authenticated user profile.
+   + **detectFieldLengths** - Indicates that field lengths for array and character fields will be detected. Specifying a field length for
+output arrays ensures only those elements that are set in the array are returned. Specifying a length
+field for large character fields improves the processing of the character field. If not specified, length
+field processing is not performed.
+   + **serviceType** - Specifies the type of service to be installed. A value of *SOAP11 or *SOAP12 indicates that the
+program object should be installed as a SOAP 1.1 or SOAP 1.2 service, respectively. A value of *REST
+indicates that the program object should be installed as a REST service. If not specified the default
+value of *SOAP11 is used.
+   + **host** - 
+   + **targetNamespace** - 
+   + **propertiesFile** - 
+   + **libraryList** - 
+   + **libraryListPosition** - 
+   + **transportMetadata** - 
+   + **transportHeaders** - 
+   + **useParamNameAsElementName** - 
+   + **properties** - 
+
 
 # How to use IWS Builder
 The project was created as a Maven project and can be used with Maven. 
