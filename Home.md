@@ -128,18 +128,24 @@ SOAP services. This parameter is optional.
             "SIROUTER.RESPONSECODE.usage": "output",
             "SIROUTER.RESPONSEHEADERS.usage": "output",
             "responses": {
-                "200": {
-                    "description": "Successful operation XXXXXX"
-                },
-                "400": {
-                    "description": "yyyyyyy"
-                }
+                ...
             }
         }
     ]
 ```
 **properties** - The properties follow the rules of Java properties file. For more details see [Integrated Web Services Server Administration and Programming Guide](ftp://public.dhe.ibm.com/systems/support/i/iws/systems_i_software_iws_pdf_WebServicesServer_new.pdf)
 
+```
+    "responses": {
+        "200": {
+            "description": "Successful operation XXXXXX"
+        },
+        "400": {
+            "description": "yyyyyyy"
+        }
+    }
+```
+**responses** - Describe responses for operation with HTTP code und description.
 
 # How to use IWS Builder
 The project was created as a Maven project and can be used with Maven. 
