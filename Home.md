@@ -106,7 +106,7 @@ implementation code (i.e. ILE program object). Specify localhost if the web serv
 code resides on the same server as the integrated web services server. A secure channel between the
 server and the server hosting the web service implementation code may be requested by
 appending :SECURE to the host value. For example, -host iserver.com:SECURE.
-   + **targetNamespace** - 
+   + **targetNamespace** - Relevant for SOAP messages.
    + **propertiesFile** - Specifies an absolute path to file that contains various web service properties. The property file is created by IWS Builder. See Key "properties". The property file
 follows the rules of Java properties file. For example, to indicate a line is a comment, you would start
 the line with a pound sign ('#'). REST properties such as the URI path template, HTTP request
