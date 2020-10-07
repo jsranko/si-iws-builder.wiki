@@ -101,14 +101,37 @@ field processing is not performed.
 program object should be installed as a SOAP 1.1 or SOAP 1.2 service, respectively. A value of *REST
 indicates that the program object should be installed as a REST service. If not specified the default
 value of *SOAP11 is used.
-   + **host** - 
+   + **host** - Specifies the host name or internet protocol (IP) address of the server hosting the web service
+implementation code (i.e. ILE program object). Specify localhost if the web service implementation
+code resides on the same server as the integrated web services server. A secure channel between the
+server and the server hosting the web service implementation code may be requested by
+appending :SECURE to the host value. For example, -host iserver.com:SECURE.
    + **targetNamespace** - 
-   + **propertiesFile** - 
-   + **libraryList** - 
-   + **libraryListPosition** - 
-   + **transportMetadata** - 
-   + **transportHeaders** - 
-   + **useParamNameAsElementName** - 
+   + **propertiesFile** - Specifies an absolute path to file that contains various web service properties. The property file is created by IWS Builder. See Key "properties". The property file
+follows the rules of Java properties file. For example, to indicate a line is a comment, you would start
+the line with a pound sign ('#'). REST properties such as the URI path template, HTTP request
+method, and the content type of the response may be specified in the file for each entry point in the
+program object.
+   + **libraryList** - Specifies a list of libraries that will be added to the library list prior to invoking the web service. Each
+library in the list must be delimited by a colon.
+   + **libraryListPosition** - Specifies the position in the user portion of the job library list where the list of libraries specified in -
+libraryList will be placed. A value of *FIRST inserts the libraries at the beginning of the user
+portion of the library list. A value of *LAST inserts the libraries at the end of the user portion of the
+library list. If not specified, a value of *LAST will be used.
+   + **transportMetadata** - Specifies what transport metadata to pass to the web service implementation code. Transport
+metadata is passed as environment variables. The default value of *NONE indicates that no metadata
+is set. A colon delimited string of metadata can also be specified. Supported value(s): REMOTE_ADDR,
+REMOTE_USER, REQUEST_METHOD, REQUEST_URL, REQUEST_URI, QUERY_STRING, SERVER_NAME
+and SERVER_PORT.
+   + **transportHeaders** - Specifies what transport headers (e.g. HTTP headers) to pass to the web service implementation
+code. Transport headers are passed as environment variables. The environment variable name for
+HTTP headers is made up of the specified HTTP header prefixed with 'HTTP_', all uppercased. For example, if 'Content-type' is specified, then the environment variable name would be
+'HTTP_CONTENT-TYPE'. The default value of *NONE indicates that no transport headers should be
+set. A colon delimited string of transport headers can also be specified.
+   + **useParamNameAsElementName** - Indicates whether the element name should be matched to the parameter name for the wrapper
+element in XML payloads. If specified, the wrapper element name will match the parameter name. If
+not specified, the wrapper element name will match the structure name. This parameter is ignored for
+SOAP services. This parameter is optional.
    + **properties** - 
 
 
