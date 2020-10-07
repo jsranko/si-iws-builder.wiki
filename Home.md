@@ -58,28 +58,7 @@ the command fails.
             "transportHeaders": null,
             "useParamNameAsElementName": false,
             "properties": [
-                {
-                    "SIROUTER.uri.path.template": null,
-                    "SIROUTER.http.request.method": "GET",
-                    "SIROUTER.wrap.input.parameters": false,
-                    "SIROUTER.wrap.output.parameter": false,
-                    "SIROUTER.consumes": "application/json",
-                    "SIROUTER.produces": "application/json",
-                    "SIROUTER.response.code.parameter": "RESPONSECODE",
-                    "SIROUTER.http.headers.parameter": "RESPONSEHEADERS",
-                    "SIROUTER.PAYLOADIN.usage": "input",
-                    "SIROUTER.PAYLOADOUT.usage": "output",
-                    "SIROUTER.RESPONSECODE.usage": "output",
-                    "SIROUTER.RESPONSEHEADERS.usage": "output",
-                    "responses": {
-                        "200": {
-                            "description": "Successful operation XXXXXX"
-                        },
-                        "400": {
-                            "description": "yyyyyyy"
-                        }
-                    }
-                }
+                ...
             ]
         }
     ]
@@ -132,7 +111,32 @@ set. A colon delimited string of transport headers can also be specified.
 element in XML payloads. If specified, the wrapper element name will match the parameter name. If
 not specified, the wrapper element name will match the structure name. This parameter is ignored for
 SOAP services. This parameter is optional.
-   + **properties** - 
+
+```
+{
+    "SIROUTER.uri.path.template": null,
+    "SIROUTER.http.request.method": "GET",
+    "SIROUTER.wrap.input.parameters": false,
+    "SIROUTER.wrap.output.parameter": false,
+    "SIROUTER.consumes": "application/json",
+    "SIROUTER.produces": "application/json",
+    "SIROUTER.response.code.parameter": "RESPONSECODE",
+    "SIROUTER.http.headers.parameter": "RESPONSEHEADERS",
+    "SIROUTER.PAYLOADIN.usage": "input",
+    "SIROUTER.PAYLOADOUT.usage": "output",
+    "SIROUTER.RESPONSECODE.usage": "output",
+    "SIROUTER.RESPONSEHEADERS.usage": "output",
+    "responses": {
+        "200": {
+            "description": "Successful operation XXXXXX"
+        },
+        "400": {
+            "description": "yyyyyyy"
+        }
+    }
+}
+```
+**properties** - X
 
 
 # How to use IWS Builder
