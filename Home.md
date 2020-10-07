@@ -138,7 +138,7 @@ SOAP services. This parameter is optional.
         }
     ]
 ```
-**properties** - X
+**properties** - The properties follow the rules of Java properties file. For more details see [Integrated Web Services Server Administration and Programming Guide](ftp://public.dhe.ibm.com/systems/support/i/iws/systems_i_software_iws_pdf_WebServicesServer_new.pdf)
 
 
 # How to use IWS Builder
