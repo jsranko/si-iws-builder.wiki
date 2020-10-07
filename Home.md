@@ -5,6 +5,7 @@ si-iws-builder is an opensource library to save IBM IWS (IBM Integrated Web Appl
 * save creation time
 * save time for changes
 * ... and much more
+The library is based on IBM Qshell tools. For more details see here [Integrated Web Services for IBM i - Web services made easy](https://www.ibm.com/support/pages/integrated-web-services-ibm-i-web-services-made-easy)
 
 # How to create IWSS definition
 IWSS (Integrated Web application Server Source) describes services for one server.
@@ -66,8 +67,23 @@ IWSS (Integrated Web application Server Source) describes services for one serve
     ]
 }
 ```
-* Server - Describe new integrated Web services server with the specified name. The name must be unique.
-* > Name - x
+1. Server - Describe a new integrated Web services server with the specified name. The name must be unique.
+    + Name - Specifies the name of the web services server to be created
+    + Port - Specifies the starting port number for generating ports required by the web services server. On
+creation, a port block of 10 ports is assumed to be available for the server, starting from the specified
+starting-port, although only four ports are used by default 
+    + userId - Specifies the user profile the web services server will run under. If not specified, QWSERVICE will be
+used, unless the caller of the command does not have authority to use the profile, in which case the
+caller's profile will be used. If a user ID is specified, the command will fail if the user profile of the
+caller of the command does not have *ALLOBJ or *USE authority to the specified user ID.
+    + version - Indicating which version of web services server should be created. If a value of *DEFAULT is
+specified, the default version of a web services server for the installed operating system release will
+be created. If a value of *CURRENT is specified, the most current version of web services server for
+the installed release will be created. If not specified, a value of *DEFAULT will be used.
+    + printErrorDetails - Indicates that additional error information, such as stack traces and error codes, should be shown if
+the command fails.
+
+
 # How to use IWS Builder
 The project was created as a Maven project and can be used with Maven. 
 
