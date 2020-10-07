@@ -21,7 +21,7 @@ IWSS (Integrated Web application Server Source) describes services for one serve
     ...
 }
 ```
-1. **Server** - Describe a new integrated Web services server with the specified name. The name must be unique.
+**Server** - Describe a new integrated Web services server with the specified name. The name must be unique.
     + **Name** - Specifies the name of the web services server to be created
     + **Port** - Specifies the starting port number for generating ports required by the web services server. On
 creation, a port block of 10 ports is assumed to be available for the server, starting from the specified
