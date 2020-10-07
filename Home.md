@@ -145,7 +145,7 @@ SOAP services. This parameter is optional.
         }
     }
 ```
-**responses** - Describe responses for operation with HTTP code und description.
+**responses** - Describe responses for operation with HTTP code und describe the conditions for error responses.
 
 # How to use IWS Builder
 The project was created as a Maven project and can be used with Maven. 
