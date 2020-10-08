@@ -160,6 +160,15 @@ curl https://api.github.com/repos/jsranko/si-iws-builder/releases/latest --insec
 | jq '.assets[].browser_download_url | select(contains("with-"))' 
 | xargs -n1 curl --output si-iws-builder-latest.jar --insecure
 ```
+
+## Use with Maven
+1. got into the target directory
+```
+cd si-iws-builder/IWSBuilder/target
+```
+
+## Use the app
+
 2. Run with the configuration from ifs
 ```
 java -cp si-iws-builder-latest.jar 
@@ -170,6 +179,7 @@ java -cp si-iws-builder-latest.jar
 java -cp si-iws-builder-latest.jar 
      de.sranko_informatik.ibmi.iwsbuilder.App "/QSYS.LIB/SIIIA.LIB/QIWSSSRC.FILE/SIIIA.MBR"
 ```
+
 
 # How to debug IWS Builder
 
