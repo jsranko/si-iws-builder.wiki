@@ -161,7 +161,7 @@ Download the latest version of .jar file
 ```
 curl https://api.github.com/repos/jsranko/si-iws-builder/releases/latest --insecure 
 | jq '.assets[].browser_download_url | select(contains("with-"))' 
-| xargs -n1 curl --output si-iws-builder-latest.jar --insecure
+| xargs -n1 curl --output si-iws-builder-latest.jar --insecure --location
 ```
 
 ## Use with Maven
