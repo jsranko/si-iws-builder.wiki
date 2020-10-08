@@ -148,11 +148,9 @@ SOAP services. This parameter is optional.
 **responses** - Describe responses for operation with HTTP code and description.
 
 # How to use IWS Builder
-The project was created as a Maven project and can be used with Maven. 
+To use IWS Builder a JAR file with all dependencies is required. IWS Builder is a Maven project, therefore JAR files can be created with Maven or the latest version of JAR files can be downloaded from GITHUB.
 
-Here are the instructions for use without Maven:
-
-## Use without Maven
+## Use without Maven (download from GitHub)
 
 1. Download a .jar file
 ```
