@@ -152,9 +152,7 @@ To use IWS Builder a JAR file with all dependencies is required. IWS Builder is 
 
 ## Use without Maven (download from GitHub)
 
-1. Download a .jar file
-
-Install dependencies 
+For download, a .jar file you will need install some dependencies 
 ```
 yum install curl jq
 ```
