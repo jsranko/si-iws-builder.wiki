@@ -17,6 +17,7 @@ IWSS (Integrated Web application Server Source) describes services for one serve
         "name": "SIIIA",
         "port": 16787,
         "userId": "QWSERVICE",
+        "noHttp": true,
         "version": "*CURRENT",
         "printErrorDetails": false
     },
@@ -32,6 +33,8 @@ starting-port, although only four ports are used by default
 used, unless the caller of the command does not have authority to use the profile, in which case the
 caller's profile will be used. If a user ID is specified, the command will fail if the user profile of the
 caller of the command does not have *ALLOBJ or *USE authority to the specified user ID.
+   + **noHttp** - Indicates that an associated HTTP server should not be created. If not specified, an associated HTTP
+server is created.
    + **version** - Indicating which version of web services server should be created. If a value of *DEFAULT is
 specified, the default version of a web services server for the installed operating system release will
 be created. If a value of *CURRENT is specified, the most current version of web services server for
