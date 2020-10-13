@@ -1,5 +1,5 @@
 # si-iws-builder (IWS Builder)
-si-iws-builder is an opensource library to save IBM IWS (IBM Integrated Web Application Server) server definition in text/JSON format. WebService definition in text format brings the following advantages:
+si-iws-builder is an opensource library to save IBM IWS (IBM Integrated Web services Server) server definition in text/JSON format. WebService definition in text format brings the following advantages:
 * reusable
 * traceable
 * save creation time
