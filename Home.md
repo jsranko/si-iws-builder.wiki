@@ -191,16 +191,13 @@ java -cp si-iws-builder-jar-with-dependencies.jar
 ```
 java -Xdebug 
      -Xrunjdwp:transport=dt_socket,address=8998,server=y 
-     -cp si-iws-builder-latest.jar 
-     de.sranko_informatik.ibmi.iwsbuilder.App "SIIIA.iws"
+     -cp si-iws-builder-jar-with-dependencies.jar 
+     de.sranko_informatik.ibmi.iwsbuilder.App "/home/cecuser/si-iws-builder/IWSBuilder/src/main/qiwsssrc/HELLOWORLD.IWSS"
 ```
 2. Debug with the configuration from QSYS.LIB
 ```
 java -Xdebug 
      -Xrunjdwp:transport=dt_socket,address=8998,server=y 
-     -cp si-iws-builder-latest.jar 
-     de.sranko_informatik.ibmi.iwsbuilder.App "/QSYS.LIB/SIIIA.LIB/QIWSSSRC.FILE/SIIIA.MBR"
-```
-
-
+     -cp si-iws-builder-jar-with-dependencies.jar 
+     de.sranko_informatik.ibmi.iwsbuilder.App "/QSYS.LIB/SIIWSB.LIB/QIWSSSRC.FILE/HELLOWORLD.MBR"
 ```
