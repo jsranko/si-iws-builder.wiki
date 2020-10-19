@@ -162,7 +162,7 @@ yum install curl jq
 
 Download the latest version of .jar file
 ```
-curl http://files.sranko-informatik.de/getGithubPackage.php?package=si-iws-builder-latest --output si-iws-builder-latest.jar --insecure
+curl http://files.sranko-informatik.de/getGithubPackage.php?package=si-iws-builder-latest --output si-iws-builder-jar-with-dependencies.jar --insecure
 ```
 
 ## Use with Maven
@@ -175,13 +175,13 @@ cd si-iws-builder/IWSBuilder/target
 
 1. Run with the configuration from ifs
 ```
-java -cp si-iws-builder-latest.jar 
-     de.sranko_informatik.ibmi.iwsbuilder.App "SIIIA.iws"
+java -cp si-iws-builder-jar-with-dependencies.jar 
+     de.sranko_informatik.ibmi.iwsbuilder.App "/home/cecuser/si-iws-builder/IWSBuilder/src/main/qiwsssrc/HELLOWORLD.IWSS"
 ```
 2. Run with the configuration from QSYS.LIB
 ```
-java -cp si-iws-builder-latest.jar 
-     de.sranko_informatik.ibmi.iwsbuilder.App "/QSYS.LIB/SIIIA.LIB/QIWSSSRC.FILE/SIIIA.MBR"
+java -cp si-iws-builder-jar-with-dependencies.jar
+     de.sranko_informatik.ibmi.iwsbuilder.App "/QSYS.LIB/SIIWSB.LIB/QIWSSSRC.FILE/HELLOWORLD.MBR"
 ```
 
 
